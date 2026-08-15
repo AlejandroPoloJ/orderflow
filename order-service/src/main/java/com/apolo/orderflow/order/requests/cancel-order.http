@@ -1,0 +1,2 @@
+### Cancel an Order
+POST http://localhost:8081/api/orders/93c507a3-29c8-45b1-88d7-6ad97d256f94/cancel

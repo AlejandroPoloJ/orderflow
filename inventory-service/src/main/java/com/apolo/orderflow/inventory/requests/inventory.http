@@ -1,0 +1,7 @@
+### Obtener stock de un producto
+GET http://localhost:8082/api/inventory/PROD-001
+Accept: application/json
+
+### Obtener stock de varios productos
+GET http://localhost:8082/api/inventory?productIds=PROD-001,PROD-002,PROD-003
+Accept: application/json

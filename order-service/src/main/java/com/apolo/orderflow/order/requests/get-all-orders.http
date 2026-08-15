@@ -1,0 +1,11 @@
+### Get All Orders
+GET http://localhost:8081/api/orders
+
+### Filtrar por cliente
+GET http://localhost:8081/api/orders?customerId=CUS-001
+
+### Filtrar por estado
+GET http://localhost:8081/api/orders?status=CANCELLED
+
+### Filtrar por cliente y estado
+GET http://localhost:8081/api/orders?customerId=CUS-001&status=CREATED

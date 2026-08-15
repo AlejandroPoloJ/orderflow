@@ -1,0 +1,2 @@
+### Get an Order by Id
+GET http://localhost:8081/api/orders/f059cb57-4e66-4422-8f70-f0dc8f6d7c77

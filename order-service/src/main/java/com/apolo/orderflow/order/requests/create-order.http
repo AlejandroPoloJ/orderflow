@@ -1,0 +1,17 @@
+### Create An Order
+POST http://localhost:8081/api/orders
+Content-Type: application/json
+
+{
+  "customerId": "CUS-002",
+  "items": [
+    {
+      "productId": "PROD-002",
+      "quantity": 30,
+      "unitPrice": 25.50
+    }
+  ]
+}
+> {%
+    client.global.set("orderId", response.body.id);
+%}
